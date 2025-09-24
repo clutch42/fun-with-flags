@@ -1,0 +1,22 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="256" cy="256" r="256" fill="#1E40AF"/>
+
+  <!-- Flag pole -->
+  <rect x="80" y="120" width="8" height="280" fill="#6B7280" rx="4"/>
+
+  <!-- Flag background -->
+  <rect x="88" y="120" width="280" height="180" fill="#F1F5F9" rx="8"/>
+
+  <!-- Flag stripes (representing various flag patterns) -->
+  <rect x="88" y="120" width="280" height="60" fill="#DC2626" rx="8 8 0 0"/>
+  <rect x="88" y="180" width="280" height="60" fill="#FFFFFF"/>
+  <rect x="88" y="240" width="280" height="60" fill="#059669" rx="0 0 8 8"/>
+
+  <!-- Small decorative star -->
+  <polygon points="200,160 205,175 220,175 208,185 213,200 200,190 187,200 192,185 180,175 195,175" fill="#FBBF24"/>
+
+  <!-- Quiz element - question mark -->
+  <circle cx="350" cy="380" r="45" fill="#FFFFFF" opacity="0.9"/>
+  <text x="350" y="400" text-anchor="middle" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#1E40AF">?</text>
+</svg>
